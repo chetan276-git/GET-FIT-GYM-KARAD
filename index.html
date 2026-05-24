@@ -1,0 +1,1239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GET FIT | Elite Fitness Experience</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <style>
+              * {
+                font-family: 'Inter', sans-serif;
+              }
+
+              body {
+                background: #000;
+                color: white;
+                overflow-x: hidden;
+              }
+
+              h1, h2, h3 {
+                font-family: 'Anton', sans-serif;
+                letter-spacing: 1px;
+              }
+
+              .hero-gradient {
+                background:
+                radial-gradient(circle at top left, rgba(255,208,0,0.18), transparent 30%),
+                radial-gradient(circle at bottom right, rgba(255,208,0,0.08), transparent 30%),
+                #050505;
+              }
+
+              .outline-text {
+           color: rgba(255,208,0,0.08);
+      -webkit-text-stroke: 2px #ffd000;
+      text-shadow:
+        0 0 12px rgba(255,208,0,0.35),
+        0 0 30px rgba(255,208,0,0.18);
+              }
+
+              .premium-card {
+                background: linear-gradient(145deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+                border: 1px solid rgba(255,255,255,0.08);
+                backdrop-filter: blur(10px);
+              }
+
+              .yellow-btn {
+                background: #ffd000;
+                color: black;
+                transition: 0.4s;
+              }
+
+              .yellow-btn:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 20px 40px rgba(255,208,0,0.25);
+              }
+
+              .moving-line {
+                position: absolute;
+                width: 200%;
+                height: 1px;
+                background: linear-gradient(to right, transparent, #ffd000, transparent);
+                animation: lineMove 7s linear infinite;
+                opacity: 0.25;
+              }
+
+              @keyframes lineMove {
+                from {
+                  transform: translateX(-50%);
+                }
+                to {
+                  transform: translateX(0%);
+                }
+              }
+
+              .marquee-track {
+                width: max-content;
+                animation: marqueeMove 25s linear infinite;
+              }
+
+              .marquee-content {
+                display: flex;
+                align-items: center;
+              }
+
+              @keyframes marqueeMove {
+                from {
+                  transform: translateX(0%);
+                }
+
+                to {
+                  transform: translateX(-50%);
+                }
+              }
+                to {
+                  transform: translateX(0%);
+                }
+              }
+
+              .grid-pattern {
+                background-image:
+                linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+                background-size: 40px 40px;
+              }
+
+              .fade-up {
+                opacity: 0;
+                transform: translateY(40px);
+                transition: all 1s ease;
+              }
+
+              .fade-up.active {
+                opacity: 1;
+                transform: translateY(0);
+              }
+
+              ::-webkit-scrollbar {
+                width: 8px;
+              }
+
+              ::-webkit-scrollbar-thumb {
+                background: #ffd000;
+                border-radius: 30px;
+              }
+    </style>
+  </head>
+  <body>
+    <!-- Hero -->
+    <section
+      class="relative min-h-screen overflow-hidden hero-gradient grid-pattern"
+    >
+      <div
+        class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_top_left,rgba(255,208,0,0.12),transparent_35%)]"
+      ></div>
+      <div
+        class="absolute bottom-0 right-0 w-full h-full bg-[radial-gradient(circle_at_bottom_right,rgba(255,208,0,0.08),transparent_35%)]"
+      ></div>
+
+      <div class="moving-line top-24"></div>
+      <div class="moving-line bottom-32"></div>
+
+      <nav
+        class="relative z-50 max-w-7xl mx-auto px-6 py-8 flex justify-between items-center"
+      >
+        <h1 class="text-4xl text-yellow-400">GET FIT</h1>
+
+        <div class="hidden md:flex gap-10 text-sm font-medium text-gray-300">
+          <a href="#" class="hover:text-yellow-400">Programs</a>
+          <a href="#" class="hover:text-yellow-400">Facilities</a>
+          <a href="#" class="hover:text-yellow-400">Transformation</a>
+          <a href="#" class="hover:text-yellow-400">Contact</a>
+        </div>
+
+        <button
+          class="yellow-btn px-6 py-3 rounded-full font-bold hidden md:block"
+        >
+          Join Now
+        </button>
+      </nav>
+
+      <div
+        class="max-w-7xl mx-auto px-6 pt-10 lg:pt-0 relative z-10 min-h-[90vh] grid lg:grid-cols-2 gap-16 items-center"
+      >
+        <div>
+          <div
+            class="inline-flex items-center gap-3 premium-card px-5 py-3 rounded-full mb-8 border border-yellow-400/20"
+          >
+            <div class="w-3 h-3 bg-yellow-400 rounded-full animate-pulse"></div>
+            <p
+              class="uppercase tracking-[4px] text-yellow-400 text-xs font-semibold flex-1"
+            >
+              5.0 Rated Fitness Center In Karad
+            </p>
+          </div>
+
+          <h1 class="text-6xl md:text-8xl leading-none mb-8">
+            NO
+            <span class="outline-text block">EXCUSES</span>
+            ONLY
+            <span class="text-yellow-400 block">RESULTS</span>
+          </h1>
+
+          <p class="text-gray-400 text-lg leading-relaxed max-w-2xl mb-10">
+            Premium fitness center featuring world-class strength & cardio
+            equipment, expert trainers, HIIT workouts, Crossfit, Yoga, Zumba,
+            nutrition consulting, and a highly motivating atmosphere.
+          </p>
+
+          <div class="flex flex-wrap gap-5 mb-12">
+            <button class="yellow-btn px-8 py-4 rounded-full font-bold text-lg">
+              Join Membership
+            </button>
+
+            <button
+              class="border border-yellow-400 px-8 py-4 rounded-full text-yellow-400 font-semibold hover:bg-yellow-400 hover:text-black transition"
+            >
+              Book Free Trial
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="relative hidden lg:flex justify-center items-center min-h-[700px]"
+        >
+          <div class="relative w-[420px] z-10">
+            <div
+              class="rounded-[40px] overflow-hidden border border-yellow-400/20 shadow-2xl shadow-yellow-400/10"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=1200&auto=format&fit=crop"
+                class="w-full h-[560px] object-cover"
+              />
+            </div>
+
+            <div
+              class="absolute -top-8 -left-16 premium-card rounded-3xl px-6 py-5 w-60 border border-yellow-400/10"
+            >
+              <div class="flex items-center gap-4 mb-3">
+                <div
+                  class="w-12 h-12 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-xl"
+                >
+                  <i class="fa-solid fa-fire"></i>
+                </div>
+
+                <div>
+                  <h3 class="text-2xl">HIIT</h3>
+                  <p class="text-gray-400 text-sm">Fat Burn Training</p>
+                </div>
+              </div>
+
+              <p class="text-gray-400 text-sm leading-relaxed">
+                High intensity workouts for endurance and transformation.
+              </p>
+            </div>
+
+            <div
+              class="absolute -bottom-8 -right-16 premium-card rounded-3xl px-6 py-5 w-60 border border-yellow-400/10"
+            >
+              <div class="flex items-center gap-4 mb-3">
+                <div
+                  class="w-12 h-12 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-xl"
+                >
+                  <i class="fa-solid fa-dumbbell"></i>
+                </div>
+
+                <div>
+                  <h3 class="text-2xl">Strength</h3>
+                  <p class="text-gray-400 text-sm">Power Training</p>
+                </div>
+              </div>
+
+              <p class="text-gray-400 text-sm leading-relaxed">
+                Professional strength and muscle building workouts.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gym Highlights -->
+    <section class="py-10 bg-black border-y border-white/10">
+      <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-6">
+        <div
+          class="premium-card rounded-3xl p-6 flex items-center gap-5 fade-up"
+        >
+          <div
+            class="w-16 h-16 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-2xl"
+          >
+            <i class="fa-solid fa-dumbbell"></i>
+          </div>
+
+          <div>
+            <h3 class="text-2xl mb-1">Premium Machines</h3>
+            <p class="text-gray-400 text-sm">Strength & Cardio</p>
+          </div>
+        </div>
+
+        <div
+          class="premium-card rounded-3xl p-6 flex items-center gap-5 fade-up"
+        >
+          <div
+            class="w-16 h-16 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-2xl"
+          >
+            <i class="fa-solid fa-user-group"></i>
+          </div>
+
+          <div>
+            <h3 class="text-2xl mb-1">Expert Trainers</h3>
+            <p class="text-gray-400 text-sm">Professional Guidance</p>
+          </div>
+        </div>
+
+        <div
+          class="premium-card rounded-3xl p-6 flex items-center gap-5 fade-up"
+        >
+          <div
+            class="w-16 h-16 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-2xl"
+          >
+            <i class="fa-solid fa-fire"></i>
+          </div>
+
+          <div>
+            <h3 class="text-2xl mb-1">HIIT & Crossfit</h3>
+            <p class="text-gray-400 text-sm">High Energy Training</p>
+          </div>
+        </div>
+
+        <div
+          class="premium-card rounded-3xl p-6 flex items-center gap-5 fade-up"
+        >
+          <div
+            class="w-16 h-16 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-2xl"
+          >
+            <i class="fa-solid fa-spa"></i>
+          </div>
+
+          <div>
+            <h3 class="text-2xl mb-1">Yoga & Wellness</h3>
+            <p class="text-gray-400 text-sm">Mind & Body Balance</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Strip -->
+    <section
+      class="py-6 border-y border-white/10 overflow-hidden bg-black relative"
+    >
+      <div class="flex whitespace-nowrap marquee-track">
+        <div
+          class="flex items-center gap-16 text-2xl md:text-3xl font-bold text-yellow-400 px-8 marquee-content"
+        >
+          <span>• CROSSFIT</span>
+          <span>• YOGA</span>
+          <span>• PERSONAL TRAINING</span>
+          <span>• ZUMBA</span>
+          <span>• CARDIO</span>
+          <span>• HIIT WORKOUTS</span>
+          <span>• PILATES</span>
+          <span>• WEIGHT TRAINING</span>
+        </div>
+
+        <div
+          class="flex items-center gap-16 text-2xl md:text-3xl font-bold text-yellow-400 px-8 marquee-content"
+        >
+          <span>• CROSSFIT</span>
+          <span>• YOGA</span>
+          <span>• PERSONAL TRAINING</span>
+          <span>• ZUMBA</span>
+          <span>• CARDIO</span>
+          <span>• HIIT WORKOUTS</span>
+          <span>• PILATES</span>
+          <span>• WEIGHT TRAINING</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Gym -->
+    <section class="pt-20 pb-0 md:py-28 bg-[#050505]">
+      <div
+        class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center"
+      >
+        <div class="fade-up">
+          <p class="text-yellow-400 uppercase tracking-[5px] text-sm mb-5">
+            About Get Fit
+          </p>
+
+          <h2 class="text-5xl md:text-7xl leading-none mb-8">
+            FITNESS
+            <span class="outline-text block">REDEFINED</span>
+          </h2>
+
+          <p class="text-gray-400 leading-relaxed text-lg mb-8">
+            GET FIT is one of the top-rated fitness centers in Karad known for
+            its motivating atmosphere, premium workout equipment, professional
+            trainers, and transformation-focused programs.
+          </p>
+
+          <p class="text-gray-400 leading-relaxed text-lg mb-10">
+            From strength training and cardio to Crossfit, Yoga, Pilates, HIIT,
+            and Zumba — GET FIT offers a complete modern fitness experience for
+            all fitness levels.
+          </p>
+
+          <div class="grid grid-cols-2 gap-5">
+            <div class="premium-card rounded-3xl p-6">
+              <h3 class="text-3xl text-yellow-400 mb-2">5.0★</h3>
+              <p class="text-gray-400">Top-rated gym experience.</p>
+            </div>
+
+            <div class="premium-card rounded-3xl p-6">
+              <h3 class="text-3xl text-yellow-400 mb-2">71+</h3>
+              <p class="text-gray-400">Positive Google reviews.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-6 fade-up">
+          <!-- Image 1 -->
+          <div class="overflow-hidden rounded-[32px] h-[320px]">
+            <img
+              src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1200&auto=format&fit=crop"
+              class="w-full h-full object-cover hover:scale-110 transition duration-700"
+            />
+          </div>
+
+          <!-- Image 2 -->
+          <div class="overflow-hidden rounded-[32px] h-[320px] mt-16">
+            <img
+              src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=1200&auto=format&fit=crop"
+              class="w-full h-full object-cover hover:scale-110 transition duration-700"
+            />
+          </div>
+
+          <!-- Image 3 -->
+          <div class="overflow-hidden rounded-[32px] h-[320px] -mt-16">
+            <img
+              src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1200&auto=format&fit=crop"
+              class="w-full h-full object-cover hover:scale-110 transition duration-700"
+            />
+          </div>
+
+          <!-- Image 4 -->
+          <div class="overflow-hidden rounded-[32px] h-[320px]">
+            <img
+              src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=1200&auto=format&fit=crop"
+              class="w-full h-full object-cover hover:scale-110 transition duration-700"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section class="py-20 md:py-28 bg-[#050505]">
+      <div class="max-w-7xl mx-auto px-6">
+        <div
+          class="flex flex-col lg:flex-row justify-between items-end mb-16 gap-8 fade-up"
+        >
+          <div class="w-full">
+            <p class="text-yellow-400 uppercase tracking-[5px] mb-4 text-sm">
+              Programs
+            </p>
+
+            <h2 class="text-5xl md:text-7xl leading-none">
+              FITNESS
+              <span class="outline-text block">EXPERIENCE</span>
+            </h2>
+          </div>
+
+          <p class="text-gray-400 max-w-xl leading-relaxed">
+            Premium fitness programs designed for performance, strength,
+            endurance, flexibility, and complete body transformation.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 xl:grid-cols-5 gap-4">
+          <!-- Aerobics -->
+          <div
+            class="premium-card rounded-[32px] p-8 hover:-translate-y-3 transition duration-500 fade-up"
+          >
+            <div
+              class="w-16 h-16 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-2xl mb-8"
+            >
+              <i class="fa-solid fa-person-running"></i>
+            </div>
+
+            <h3 class="text-3xl mb-4">Aerobics</h3>
+
+            <p class="text-gray-400 leading-relaxed">
+              Energetic workouts focused on stamina, flexibility, and fitness.
+            </p>
+          </div>
+
+          <!-- Crossfit -->
+          <div
+            class="premium-card rounded-[32px] p-8 hover:-translate-y-3 transition duration-500 fade-up"
+          >
+            <div
+              class="w-16 h-16 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-2xl mb-8"
+            >
+              <i class="fa-solid fa-dumbbell"></i>
+            </div>
+
+            <h3 class="text-3xl mb-4">Crossfit</h3>
+
+            <p class="text-gray-400 leading-relaxed">
+              Functional fitness and athletic conditioning workouts.
+            </p>
+          </div>
+
+          <!-- HIIT -->
+          <div
+            class="premium-card rounded-[32px] p-8 hover:-translate-y-3 transition duration-500 fade-up"
+          >
+            <div
+              class="w-16 h-16 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-2xl mb-8"
+            >
+              <i class="fa-solid fa-fire"></i>
+            </div>
+
+            <h3 class="text-3xl mb-4">HIIT Classes</h3>
+
+            <p class="text-gray-400 leading-relaxed">
+              High-intensity workouts designed for fat burn and endurance.
+            </p>
+          </div>
+
+          <!-- Nutrition -->
+          <div
+            class="premium-card rounded-[32px] p-8 hover:-translate-y-3 transition duration-500 fade-up"
+          >
+            <div
+              class="w-16 h-16 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-2xl mb-8"
+            >
+              <i class="fa-solid fa-apple-whole"></i>
+            </div>
+
+            <h3 class="text-3xl mb-4">Nutrition</h3>
+
+            <p class="text-gray-400 leading-relaxed">
+              Professional diet consulting and transformation guidance.
+            </p>
+          </div>
+
+          <!-- Personal Training -->
+          <div
+            class="premium-card rounded-[32px] p-8 hover:-translate-y-3 transition duration-500 fade-up"
+          >
+            <div
+              class="w-16 h-16 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-2xl mb-8"
+            >
+              <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+
+            <h3 class="text-3xl mb-4">Personal Training</h3>
+
+            <p class="text-gray-400 leading-relaxed">
+              Customized coaching and workout planning for faster results.
+            </p>
+          </div>
+
+          <!-- Pilates -->
+          <div
+            class="premium-card rounded-[32px] p-8 hover:-translate-y-3 transition duration-500 fade-up"
+          >
+            <div
+              class="w-16 h-16 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-2xl mb-8"
+            >
+              <i class="fa-solid fa-spa"></i>
+            </div>
+
+            <h3 class="text-3xl mb-4">Pilates</h3>
+
+            <p class="text-gray-400 leading-relaxed">
+              Improve posture, flexibility, and body balance with guided
+              sessions.
+            </p>
+          </div>
+
+          <!-- Spa -->
+          <div
+            class="premium-card rounded-[32px] p-8 hover:-translate-y-3 transition duration-500 fade-up"
+          >
+            <div
+              class="w-16 h-16 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-2xl mb-8"
+            >
+              <i class="fa-solid fa-hot-tub-person"></i>
+            </div>
+
+            <h3 class="text-3xl mb-4">Spa Services</h3>
+
+            <p class="text-gray-400 leading-relaxed">
+              Relaxation and wellness treatments for complete recovery.
+            </p>
+          </div>
+
+          <!-- Weight Training -->
+          <div
+            class="premium-card rounded-[32px] p-8 hover:-translate-y-3 transition duration-500 fade-up"
+          >
+            <div
+              class="w-16 h-16 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-2xl mb-8"
+            >
+              <i class="fa-solid fa-weight-hanging"></i>
+            </div>
+
+            <h3 class="text-3xl mb-4">Weight Training</h3>
+
+            <p class="text-gray-400 leading-relaxed">
+              Professional strength and muscle-building workout programs.
+            </p>
+          </div>
+
+          <!-- Yoga -->
+          <div
+            class="premium-card rounded-[32px] p-8 hover:-translate-y-3 transition duration-500 fade-up"
+          >
+            <div
+              class="w-16 h-16 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-2xl mb-8"
+            >
+              <i class="fa-solid fa-leaf"></i>
+            </div>
+
+            <h3 class="text-3xl mb-4">Yoga</h3>
+
+            <p class="text-gray-400 leading-relaxed">
+              Enhance flexibility, mindfulness, and recovery through yoga.
+            </p>
+          </div>
+
+          <!-- Zumba -->
+          <div
+            class="premium-card rounded-[32px] p-8 hover:-translate-y-3 transition duration-500 fade-up"
+          >
+            <div
+              class="w-16 h-16 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-2xl mb-8"
+            >
+              <i class="fa-solid fa-music"></i>
+            </div>
+
+            <h3 class="text-3xl mb-4">Zumba</h3>
+
+            <p class="text-gray-400 leading-relaxed">
+              Fun dance-based cardio sessions with high-energy music and
+              movement.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 md:py-28 bg-black">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-20 fade-up">
+          <p class="text-yellow-400 uppercase tracking-[5px] text-sm mb-5">
+            Why Choose GET FIT
+          </p>
+
+          <h2 class="text-5xl md:text-7xl leading-none">
+            BUILT FOR
+            <span class="outline-text block">RESULTS</span>
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="premium-card rounded-[32px] p-8 text-center fade-up">
+            <div
+              class="w-20 h-20 bg-yellow-400 rounded-3xl flex items-center justify-center text-black text-3xl mx-auto mb-8"
+            >
+              <i class="fa-solid fa-dumbbell"></i>
+            </div>
+
+            <h3 class="text-3xl mb-4">Advanced Equipment</h3>
+            <p class="text-gray-400 leading-relaxed">
+              Premium strength and cardio machines for all workout styles.
+            </p>
+          </div>
+
+          <div class="premium-card rounded-[32px] p-8 text-center fade-up">
+            <div
+              class="w-20 h-20 bg-yellow-400 rounded-3xl flex items-center justify-center text-black text-3xl mx-auto mb-8"
+            >
+              <i class="fa-solid fa-user-check"></i>
+            </div>
+
+            <h3 class="text-3xl mb-4">Certified Trainers</h3>
+            <p class="text-gray-400 leading-relaxed">
+              Knowledgeable staff providing excellent training guidance.
+            </p>
+          </div>
+
+          <div class="premium-card rounded-[32px] p-8 text-center fade-up">
+            <div
+              class="w-20 h-20 bg-yellow-400 rounded-3xl flex items-center justify-center text-black text-3xl mx-auto mb-8"
+            >
+              <i class="fa-solid fa-bolt"></i>
+            </div>
+
+            <h3 class="text-3xl mb-4">Motivating Atmosphere</h3>
+            <p class="text-gray-400 leading-relaxed">
+              Friendly environment designed to keep you consistent and focused.
+            </p>
+          </div>
+
+          <div class="premium-card rounded-[32px] p-8 text-center fade-up">
+            <div
+              class="w-20 h-20 bg-yellow-400 rounded-3xl flex items-center justify-center text-black text-3xl mx-auto mb-8"
+            >
+              <i class="fa-solid fa-shield-heart"></i>
+            </div>
+
+            <h3 class="text-3xl mb-4">Clean Facilities</h3>
+            <p class="text-gray-400 leading-relaxed">
+              Spotless workout spaces with professional maintenance.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facilities -->
+    <section class="py-20 md:py-28 bg-[#050505] overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6">
+        <!-- Heading -->
+        <div class="text-center mb-20 fade-up">
+          <p class="text-yellow-400 uppercase tracking-[5px] mb-5 text-sm">
+            Our Services
+          </p>
+
+          <h2 class="text-5xl md:text-7xl leading-none mb-6">
+            TRAINING
+            <span class="outline-text block">PROGRAMS</span>
+          </h2>
+
+          <p class="text-gray-400 max-w-3xl mx-auto leading-relaxed text-lg">
+            GET FIT offers complete fitness solutions including strength
+            training, cardio, transformation programs, recovery sessions,
+            wellness activities, and expert fitness guidance.
+          </p>
+        </div>
+
+        <!-- Top Featured Services -->
+        <div class="grid lg:grid-cols-3 gap-8 mb-10">
+          <!-- Crossfit -->
+          <div
+            class="premium-card rounded-[36px] overflow-hidden group fade-up"
+          >
+            <div class="relative h-80 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1200&auto=format&fit=crop"
+                class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+              />
+
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent"
+              ></div>
+
+              <div class="absolute bottom-8 left-8">
+                <div
+                  class="w-16 h-16 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-2xl mb-5"
+                >
+                  <i class="fa-solid fa-dumbbell"></i>
+                </div>
+
+                <h3 class="text-4xl mb-3">Crossfit</h3>
+
+                <p class="text-gray-300 max-w-sm">
+                  Functional strength and endurance workouts for complete body
+                  transformation.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- HIIT -->
+          <div
+            class="premium-card rounded-[36px] overflow-hidden group fade-up border border-yellow-400/20"
+          >
+            <div class="relative h-80 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=1200&auto=format&fit=crop"
+                class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+              />
+
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent"
+              ></div>
+
+              <div class="absolute bottom-8 left-8">
+                <div
+                  class="w-16 h-16 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-2xl mb-5"
+                >
+                  <i class="fa-solid fa-fire"></i>
+                </div>
+
+                <h3 class="text-4xl mb-3">HIIT Training</h3>
+
+                <p class="text-gray-300 max-w-sm">
+                  High-intensity calorie burning sessions focused on performance
+                  and stamina.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Yoga -->
+          <div
+            class="premium-card rounded-[36px] overflow-hidden group fade-up"
+          >
+            <div class="relative h-80 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=1200&auto=format&fit=crop"
+                class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+              />
+
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent"
+              ></div>
+
+              <div class="absolute bottom-8 left-8">
+                <div
+                  class="w-16 h-16 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-2xl mb-5"
+                >
+                  <i class="fa-solid fa-leaf"></i>
+                </div>
+
+                <h3 class="text-4xl mb-3">Yoga & Wellness</h3>
+
+                <p class="text-gray-300 max-w-sm">
+                  Improve flexibility, mobility, recovery, and mental wellness.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Services Grid -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div
+            class="premium-card rounded-[28px] p-7 flex items-center gap-5 fade-up"
+          >
+            <div
+              class="w-14 h-14 min-w-[56px] bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-xl"
+            >
+              <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+
+            <div>
+              <h3 class="text-2xl mb-1">Personal Training</h3>
+              <p class="text-gray-400 text-sm">1-on-1 coaching</p>
+            </div>
+          </div>
+
+          <div
+            class="premium-card rounded-[28px] p-7 flex items-center gap-5 fade-up"
+          >
+            <div
+              class="w-14 h-14 min-w-[56px] bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-xl"
+            >
+              <i class="fa-solid fa-apple-whole"></i>
+            </div>
+
+            <div>
+              <h3 class="text-2xl mb-1">Nutrition</h3>
+              <p class="text-gray-400 text-sm">Diet consulting</p>
+            </div>
+          </div>
+
+          <div
+            class="premium-card rounded-[28px] p-7 flex items-center gap-5 fade-up"
+          >
+            <div
+              class="w-14 h-14 min-w-[56px] bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-xl"
+            >
+              <i class="fa-solid fa-person-running"></i>
+            </div>
+
+            <div>
+              <h3 class="text-2xl mb-1">Aerobics</h3>
+              <p class="text-gray-400 text-sm">Fitness sessions</p>
+            </div>
+          </div>
+
+          <div
+            class="premium-card rounded-[28px] p-7 flex items-center gap-5 fade-up"
+          >
+            <div
+              class="w-14 h-14 min-w-[56px] bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-xl"
+            >
+              <i class="fa-solid fa-music"></i>
+            </div>
+
+            <div>
+              <h3 class="text-2xl mb-1">Zumba</h3>
+              <p class="text-gray-400 text-sm">Dance cardio</p>
+            </div>
+          </div>
+
+          <div
+            class="premium-card rounded-[28px] p-7 flex items-center gap-5 fade-up"
+          >
+            <div
+              class="w-14 h-14 min-w-[56px] bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-xl"
+            >
+              <i class="fa-solid fa-weight-hanging"></i>
+            </div>
+
+            <div>
+              <h3 class="text-2xl mb-1">Weight Training</h3>
+              <p class="text-gray-400 text-sm">Strength workouts</p>
+            </div>
+          </div>
+
+          <div
+            class="premium-card rounded-[28px] p-7 flex items-center gap-5 fade-up"
+          >
+            <div
+              class="w-14 h-14 min-w-[56px] bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-xl"
+            >
+              <i class="fa-solid fa-spa"></i>
+            </div>
+
+            <div>
+              <h3 class="text-2xl mb-1">Pilates</h3>
+              <p class="text-gray-400 text-sm">Body balance</p>
+            </div>
+          </div>
+
+          <div
+            class="premium-card rounded-[28px] p-7 flex items-center gap-5 fade-up"
+          >
+            <div
+              class="w-14 h-14 min-w-[56px] bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-xl"
+            >
+              <i class="fa-solid fa-hot-tub-person"></i>
+            </div>
+
+            <div>
+              <h3 class="text-2xl mb-1">Spa Services</h3>
+              <p class="text-gray-400 text-sm">Recovery & wellness</p>
+            </div>
+          </div>
+
+          <div
+            class="premium-card rounded-[28px] p-7 flex items-center gap-5 fade-up border border-yellow-400/20"
+          >
+            <div
+              class="w-14 h-14 min-w-[56px] bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-xl"
+            >
+              <i class="fa-solid fa-bolt"></i>
+            </div>
+
+            <div>
+              <h3 class="text-2xl mb-1">Fitness Coaching</h3>
+              <p class="text-gray-400 text-sm">Transformation plans</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 md:py-28 bg-[#050505]">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-20 fade-up">
+          <p class="text-yellow-400 uppercase tracking-[5px] text-sm mb-5">
+            Reviews
+          </p>
+          <h2 class="text-5xl md:text-7xl leading-none">
+            MEMBER
+            <span class="outline-text block">FEEDBACK</span>
+          </h2>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-8">
+          <div class="premium-card rounded-[32px] p-8 fade-up">
+            <div class="text-yellow-400 text-2xl mb-6">★★★★★</div>
+            <p class="text-gray-300 leading-relaxed mb-8">
+              “Well maintained equipment, friendly and attentive staff. Best
+              place to workout.”
+            </p>
+            <h4 class="text-xl">Fitness Member</h4>
+          </div>
+
+          <div
+            class="premium-card rounded-[32px] p-8 border border-yellow-400/20 fade-up"
+          >
+            <div class="text-yellow-400 text-2xl mb-6">★★★★★</div>
+            <p class="text-gray-300 leading-relaxed mb-8">
+              “Atmosphere here is super motivating and trainers provide
+              excellent guidance.”
+            </p>
+            <h4 class="text-xl">Crossfit Member</h4>
+          </div>
+
+          <div class="premium-card rounded-[32px] p-8 fade-up">
+            <div class="text-yellow-400 text-2xl mb-6">★★★★★</div>
+            <p class="text-gray-300 leading-relaxed mb-8">
+              “Premium fitness experience with excellent cardio and strength
+              machines.”
+            </p>
+            <h4 class="text-xl">Gym Member</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workout Programs -->
+    <section class="py-20 md:py-28 bg-[#050505]">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-20 fade-up">
+          <p class="text-yellow-400 uppercase tracking-[5px] text-sm mb-5">
+            Workout Programs
+          </p>
+
+          <h2 class="text-5xl md:text-7xl leading-none">
+            TRAINING
+            <span class="outline-text block">PROGRAMS</span>
+          </h2>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-8">
+          <div class="premium-card rounded-[36px] overflow-hidden fade-up">
+            <img
+              src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1200&auto=format&fit=crop"
+              class="h-80 w-full object-cover"
+            />
+
+            <div class="p-8">
+              <h3 class="text-4xl mb-4">Strength Training</h3>
+
+              <p class="text-gray-400 leading-relaxed mb-6">
+                Professional muscle-building workouts using advanced gym
+                equipment.
+              </p>
+
+              <div class="flex items-center gap-3 text-yellow-400">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Weight Training</span>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="premium-card rounded-[36px] overflow-hidden fade-up border border-yellow-400/20"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=1200&auto=format&fit=crop"
+              class="h-80 w-full object-cover"
+            />
+
+            <div class="p-8">
+              <h3 class="text-4xl mb-4">HIIT & Crossfit</h3>
+
+              <p class="text-gray-400 leading-relaxed mb-6">
+                Intense calorie-burning and endurance-focused workouts for
+                transformation.
+              </p>
+
+              <div class="flex items-center gap-3 text-yellow-400">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>High Energy Sessions</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="premium-card rounded-[36px] overflow-hidden fade-up">
+            <img
+              src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=1200&auto=format&fit=crop"
+              class="h-80 w-full object-cover"
+            />
+
+            <div class="p-8">
+              <h3 class="text-4xl mb-4">Yoga & Zumba</h3>
+
+              <p class="text-gray-400 leading-relaxed mb-6">
+                Improve flexibility, recovery, and mental wellness through
+                guided sessions.
+              </p>
+
+              <div class="flex items-center gap-3 text-yellow-400">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Wellness Focused</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="py-20 md:py-28 bg-black">
+      <div
+        class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center"
+      >
+        <div class="fade-up">
+          <p class="text-yellow-400 uppercase tracking-[5px] text-sm mb-5">
+            Contact
+          </p>
+
+          <h2 class="text-5xl md:text-7xl leading-none mb-10">
+            START
+            <span class="outline-text block">TODAY</span>
+          </h2>
+
+          <div class="space-y-8 text-gray-300">
+            <div class="flex gap-5 items-start">
+              <div
+                class="w-14 h-14 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-xl flex-2"
+              >
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div class="flex-1">
+                <h4 class="text-2xl mb-2">Location</h4>
+                <p class="text-gray-400 leading-relaxed">
+                  Urban Bank Ltd, Sukhvilas Plaza, Pune Bangalore Road, near
+                  Karad, Malkapur, Maharashtra 415539
+                </p>
+              </div>
+            </div>
+
+            <div class="flex gap-5 items-start">
+              <div
+                class="w-14 h-14 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-xl"
+              >
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <h4 class="text-2xl mb-2">Phone</h4>
+                <p class="text-gray-400">+91 91309 75151</p>
+              </div>
+            </div>
+
+            <div class="flex gap-5 items-start">
+              <div
+                class="w-14 h-14 bg-yellow-400 rounded-2xl flex items-center justify-center text-black text-xl"
+              >
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div>
+                <h4 class="text-2xl mb-2">Timings</h4>
+                <p class="text-gray-400">Opens 6:00 AM Monday</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="premium-card rounded-2xl md:rounded-[40px] p-4 md:p-10 fade-up"
+        >
+          <h3 class="text-4xl mb-8">Send Inquiry</h3>
+
+          <form class="space-y-6">
+            <input
+              type="text"
+              placeholder="Your Name"
+              class="w-full bg-black border border-white/10 rounded-2xl px-6 py-5 outline-none focus:border-yellow-400 transition"
+            />
+
+            <input
+              type="email"
+              placeholder="Email Address"
+              class="w-full bg-black border border-white/10 rounded-2xl px-6 py-5 outline-none focus:border-yellow-400 transition"
+            />
+
+            <textarea
+              rows="5"
+              placeholder="Your Message"
+              class="w-full bg-black border border-white/10 rounded-2xl px-6 py-5 outline-none focus:border-yellow-400 transition"
+            ></textarea>
+
+            <button
+              class="yellow-btn w-full py-5 rounded-2xl font-bold text-lg"
+            >
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 md:py-32 relative overflow-hidden bg-black">
+      <div
+        class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,208,0,0.15),transparent_60%)]"
+      ></div>
+
+      <div class="max-w-5xl mx-auto px-6 text-center relative z-10 fade-up">
+        <p class="text-yellow-400 uppercase tracking-[6px] mb-6 text-sm">
+          Get Fit Fitness Center
+        </p>
+
+        <h2 class="text-5xl md:text-8xl leading-none mb-8">
+          BUILD
+          <span class="outline-text block">YOUR BODY</span>
+        </h2>
+
+        <p
+          class="text-gray-400 max-w-3xl mx-auto text-lg leading-relaxed mb-12"
+        >
+          Well-maintained equipment, expert trainers, motivating atmosphere, and
+          premium workout experience designed to push your limits.
+        </p>
+
+        <button class="yellow-btn px-10 py-5 rounded-full font-bold text-lg">
+          Join GET FIT Today
+        </button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-14 bg-[#050505] text-center">
+      <h2 class="text-5xl text-yellow-400 mb-4">GET FIT</h2>
+
+      <p class="text-gray-500 mb-8">
+        Urban Bank Ltd, Sukhvilas Plaza, Pune Bangalore Road, near Karad,
+        Malkapur
+      </p>
+
+      <div class="flex justify-center gap-5 text-2xl text-yellow-400 mb-8">
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-youtube"></i>
+      </div>
+
+      <p class="text-gray-600 text-sm">
+        © 2026 GET FIT Fitness Center. All Rights Reserved.
+      </p>
+    </footer>
+
+    <script>
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+          }
+        });
+      });
+
+      document
+        .querySelectorAll(".fade-up")
+        .forEach((el) => observer.observe(el));
+    </script>
+  </body>
+</html>
